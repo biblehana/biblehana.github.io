@@ -68,7 +68,9 @@
       return li;
     }));
     $("left").classList.toggle("none", !subs.length);
-    openSub(false);
+    // 휴대폰: 아래에 더 고를 메뉴가 있으면 바로 펼치고, 글 목록까지 왔으면 접어 둡니다
+    const here = path[path.length - 1];
+    openSub(!!(here && here.sub));
   }
 
   function openSub(open) {
