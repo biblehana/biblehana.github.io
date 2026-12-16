@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메시야 성경원</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+
+  <header id="header">
+    <div id="top">
+      <a id="logo" href="#home"><strong id="logoKo"></strong><span id="logoEn"></span></a>
+      <form id="search" role="search">
+        <input type="search" id="keyword" aria-label="글 제목 검색" placeholder="글 제목 검색">
+        <button type="submit">검색</button>
+      </form>
+    </div>
+    <nav aria-label="주 메뉴"><ul id="gnb"></ul></nav>
+  </header>
+
+  <div id="body">
+    <aside id="left">
+      <button type="button" id="subToggle" aria-expanded="false" aria-controls="lnb">하위 메뉴 보기</button>
+      <ul id="lnb"></ul>
+    </aside>
+    <main id="content" tabindex="-1"></main>
+  </div>
+
+  <footer id="footer"></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<noscript>이 홈페이지는 자바스크립트가 켜져 있어야 보입니다.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
