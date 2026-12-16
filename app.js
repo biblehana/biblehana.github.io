@@ -32,17 +32,34 @@
     toastTimer = setTimeout(() => $("toast").classList.remove("show"), 1800);
   }
 
+  // 검색어를 글자와 숫자로 나눕니다: "고린도 100", "고린도전서 #100", "고린도100" → 글자 + 100
+  function tokens(word) {
+    return (word || "").normalize("NFC").toLowerCase().match(/\d+|\p{L}+/gu) || [];
+  }
+  const isNum = (t) => /^\d/.test(t);
+
+  // 모든 조각이 제목에 있어야 합니다. 글자는 띄어쓰기와 기호를 무시하고,
+  // 숫자는 번호 전체가 같아야 합니다 (10으로 100을 찾지 않고, 94로 #094를 찾습니다)
+  function matches(title, toks) {
+    const text = title.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+    const nums = (title.match(/\d+/g) || []).map(Number);
+    return toks.length > 0 && toks.every((t) => (isNum(t) ? nums.includes(Number(t)) : text.includes(t)));
+  }
+
+  // 찾은 부분에 노란색 표시
   function highlight(text, word) {
-    const span = document.createDocumentFragment();
-    const low = text.toLowerCase(), w = (word || "").toLowerCase();
-    if (!w || low.length !== text.length) { span.append(text); return span; }
-    let pos = 0, i;
-    while ((i = low.indexOf(w, pos)) >= 0) {
-      span.append(text.slice(pos, i), el("mark", null, text.slice(i, i + w.length)));
-      pos = i + w.length;
+    const out = document.createDocumentFragment();
+    const on = new Array(text.length).fill(false);
+    for (const t of tokens(word)) {
+      const re = isNum(t) ? /\d+/g : new RegExp([...t].join("[^\\p{L}\\p{N}]*"), "giu");
+      for (const m of text.matchAll(re))
+        if (!isNum(t) || Number(m[0]) === Number(t)) on.fill(true, m.index, m.index + m[0].length);
     }
-    span.append(text.slice(pos));
-    return span;
+    for (let i = 0, j; i < text.length; i = j) {
+      for (j = i; j < text.length && on[j] === on[i]; j++);
+      out.append(on[i] ? el("mark", null, text.slice(i, j)) : text.slice(i, j));
+    }
+    return out;
   }
 
   function subject(post, word) {
@@ -127,16 +144,16 @@
   }
 
   function drawSearch(word, page) {
-    const w = word.toLowerCase(), found = [];
-    if (w) for (const id in PATH) if (BOARDS[id]) for (const p of BOARDS[id].posts)
-      if (p[0].toLowerCase().includes(w)) found.push([id, p]);
+    const toks = tokens(word), found = [];
+    if (toks.length) for (const id in PATH) if (BOARDS[id]) for (const p of BOARDS[id].posts)
+      if (matches(p[0], toks)) found.push([id, p]);
     const s = slice(found, page);
     const rows = s.items.map(([id, p]) => el("tr", null,
       el("td", { class: "subject" }, subject(p, word)),
       el("td", { class: "where" }, el("a", { href: "#" + id }, PATH[id][0].name + " › " + PATH[id][PATH[id].length - 1].name))));
     return [
       el("h1", { class: "boardTitle" }, el("span", null, "검색 결과")),
-      el("p", { class: "boardDesc" }, w ? `"${word}" 제목 검색: ${found.length}건` : "검색어를 입력하세요."),
+      el("p", { class: "boardDesc" }, toks.length ? `"${word}" 제목 검색: ${found.length}건` : "검색할 글자나 번호를 입력하세요."),
       table([["제목"], ["게시판", "where"]], rows, "찾은 글이 없습니다."),
       found.length ? el("div", { class: "boardBottom" }, el("span"), paging("search/" + encodeURIComponent(word), s.now, s.last)) : null
     ];
