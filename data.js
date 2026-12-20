@@ -2076,6 +2076,7 @@ const BOARDS = {
     ["고린도전서 #121", "ykchoi", "2026-12-08", "https://www.youtube.com/watch?v=9Qs3n3HQGG0"],
     ["고린도전서 #122", "ykchoi", "2026-12-08", "https://www.youtube.com/watch?v=Q8M547NZkQ0"],
     ["고린도전서 #123", "ykchoi", "2026-12-13", "https://www.youtube.com/watch?v=BNL_kja8XOk"],
+    ["고린도전서 #124", "ykchoi", "2026-12-20", "https://www.youtube.com/watch?v=7uNnskH7p4s"],
   ] },
 
   /* 바이블리서치 > 심층토론 > 창세기 1장 */
