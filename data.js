@@ -709,49 +709,49 @@ const BOARDS = {
 
   /* 사경회 > 아름다운교회 > 아름다운교회 2008 */
   "P2008": { title: "아름다운 교회 2008 (그 아들의 이름이 무엇인지 너는 아느냐)", desc: "", posts: [
-    ["아름다운 교회 2008", "Jin", "2009-12-01", ""],
+    ["아름다운 교회 2008", "Jin", "2009-12-01", "https://www.youtube.com/watch?v=HUSfBVFNOnE"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2007 */
   "MD2007": { title: "목동교회 2007", desc: "", posts: [
-    ["목동교회 2007 #1", "Jin", "2009-11-30", ""],
-    ["목동교회 2007 #2", "Jin", "2009-11-30", ""],
-    ["목동교회 2007 #3", "Jin", "2009-11-30", ""],
-    ["목동교회 2007 #4", "Jin", "2009-11-30", ""],
-    ["목동교회 2007 #5", "Jin", "2009-11-30", ""],
-    ["목동교회 2007 #6", "Jin", "2009-11-30", ""],
-    ["목동교회 2007 #7", "Jin", "2009-11-30", ""],
+    ["목동교회 2007 #1", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=GNaS0eBHr2Q"],
+    ["목동교회 2007 #2", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=w2Ky78ctjpA"],
+    ["목동교회 2007 #3", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=kuzJWxpDWEg"],
+    ["목동교회 2007 #4", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=Cw4Ax7SIaPo"],
+    ["목동교회 2007 #5", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=NnbVmNUXSuM"],
+    ["목동교회 2007 #6", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=kBojRtMoOsY"],
+    ["목동교회 2007 #7", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=wV3WXmal3GI"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2008 */
   "MD2008": { title: "목동교회 2008", desc: "", posts: [
-    ["목동교회 2008 #1", "Jin", "2009-11-30", ""],
-    ["목동교회 2008 #2", "Jin", "2009-11-30", ""],
-    ["목동교회 2008 #3", "Jin", "2009-11-30", ""],
-    ["목동교회 2008 #4", "Jin", "2009-11-30", ""],
-    ["목동교회 2008 #5", "Jin", "2009-11-30", ""],
-    ["목동교회 2008 #6", "Jin", "2009-11-30", ""],
-    ["목동교회 2008 #7", "Jin", "2009-11-30", ""],
+    ["목동교회 2008 #1", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=0AIB3wYY6PU"],
+    ["목동교회 2008 #2", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=vt5Ebo6W6OE"],
+    ["목동교회 2008 #3", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=51CqkbIners"],
+    ["목동교회 2008 #4", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=8IBTQ5wyatg"],
+    ["목동교회 2008 #5", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=JSpEm7bugcA"],
+    ["목동교회 2008 #6", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=Q4uBTJedCOc"],
+    ["목동교회 2008 #7", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=sGCRPBaJBbs"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2009 봄 */
   "MD200902": { title: "목동교회 2009 봄", desc: "", posts: [
-    ["목동교회 2009 봄 #1", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 봄 #2", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 봄 #3", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 봄 #4", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 봄 #5", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 봄 #6", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 봄 #7", "Jin", "2009-11-30", ""],
+    ["목동교회 2009 봄 #1", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=iH4Vgpe7xz8"],
+    ["목동교회 2009 봄 #2", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=vK2sxWOQSzU"],
+    ["목동교회 2009 봄 #3", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=tjklEJni7Qo"],
+    ["목동교회 2009 봄 #4", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=vDEcbDneLDw"],
+    ["목동교회 2009 봄 #5", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=a35bKwSpp08"],
+    ["목동교회 2009 봄 #6", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=cqNC-_7u_uw"],
+    ["목동교회 2009 봄 #7", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=LB3J30pmunk"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2009 가을 */
   "MD200910": { title: "목동교회 2009 가을", desc: "", posts: [
-    ["목동교회 2009 가을 # 1", "messiah4u", "2009-11-29", ""],
-    ["목동교회 2009 가을 # 2", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 가을 # 3", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 가을 # 4", "Jin", "2009-11-30", ""],
-    ["목동교회 2009 가을 # 5", "Jin", "2009-11-30", ""],
+    ["목동교회 2009 가을 # 1", "messiah4u", "2009-11-29", "https://www.youtube.com/watch?v=ifis2mFFzA8"],
+    ["목동교회 2009 가을 # 2", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=uZdr9OGa39E"],
+    ["목동교회 2009 가을 # 3", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=dORA6vnAr4A"],
+    ["목동교회 2009 가을 # 4", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=FBv4gxGO2wM"],
+    ["목동교회 2009 가을 # 5", "Jin", "2009-11-30", "https://www.youtube.com/watch?v=08iMvIN7LfY"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2010 */
@@ -768,22 +768,22 @@ const BOARDS = {
 
   /* 사경회 > 목동교회 > 목동교회 2011 */
   "md2011": { title: "목동교회 2011", desc: "", posts: [
-    ["성경 지리와 예수그리스도의 은혜 #1", "messiah4u", "2011-11-20", ""],
-    ["성경 지리와 예수그리스도의 은혜 #2", "messiah4u", "2011-11-20", ""],
-    ["성경 지리와 예수그리스도의 은혜 #3", "messiah4u", "2011-11-20", ""],
-    ["성경 지리와 예수그리스도의 은혜 #4", "messiah4u", "2011-11-20", ""],
-    ["성경 지리와 예수그리스도의 은혜 #5", "messiah4u", "2011-11-20", ""],
+    ["성경 지리와 예수그리스도의 은혜 #1", "messiah4u", "2011-11-20", "https://www.youtube.com/watch?v=grmCs_L15Ew"],
+    ["성경 지리와 예수그리스도의 은혜 #2", "messiah4u", "2011-11-20", "https://www.youtube.com/watch?v=plAX2dfmfg8"],
+    ["성경 지리와 예수그리스도의 은혜 #3", "messiah4u", "2011-11-20", "https://www.youtube.com/watch?v=5mm6wFFTc8w"],
+    ["성경 지리와 예수그리스도의 은혜 #4", "messiah4u", "2011-11-20", "https://www.youtube.com/watch?v=13Gu5aeWjjk"],
+    ["성경 지리와 예수그리스도의 은혜 #5", "messiah4u", "2011-11-20", "https://www.youtube.com/watch?v=SEeE31rkzaM"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2012 */
   "md2012": { title: "목동교회 2012", desc: "", posts: [
-    ["솔로몬의 아가 #1", "admin", "2022-01-03", ""],
-    ["솔로몬의 아가 #2", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #3", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #4", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #5", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #6", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #7", "admin", "2022-01-04", ""],
+    ["솔로몬의 아가 #1", "admin", "2022-01-03", "https://www.youtube.com/watch?v=vqgb4uL4pdw"],
+    ["솔로몬의 아가 #2", "admin", "2022-01-04", "https://www.youtube.com/watch?v=ZU52fY-8xd4"],
+    ["솔로몬의 아가 #3", "admin", "2022-01-04", "https://www.youtube.com/watch?v=onnk3IxpKgw"],
+    ["솔로몬의 아가 #4", "admin", "2022-01-04", "https://www.youtube.com/watch?v=npCdlA_IY7g"],
+    ["솔로몬의 아가 #5", "admin", "2022-01-04", "https://www.youtube.com/watch?v=OwJWEtzfZS4"],
+    ["솔로몬의 아가 #6", "admin", "2022-01-04", "https://www.youtube.com/watch?v=SFl8xXB74CU"],
+    ["솔로몬의 아가 #7", "admin", "2022-01-04", "https://www.youtube.com/watch?v=DrNIZYxvEDQ"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2018 */
@@ -792,48 +792,48 @@ const BOARDS = {
 
   /* 사경회 > 목동교회 > 목동교회 2019 */
   "MD2019": { title: "목동교회 2019", desc: "", posts: [
-    ["죄사함 #1", "admin", "2023-11-14", ""],
-    ["죄사함 #2", "admin", "2023-11-14", ""],
-    ["죄사함 #3", "admin", "2023-11-14", ""],
-    ["죄사함 #4", "admin", "2023-11-14", ""],
-    ["죄사함 #5", "admin", "2023-11-14", ""],
-    ["거듭나지 아니하면 #1", "admin", "2023-11-14", ""],
-    ["거듭나지 아니하면 #2", "admin", "2023-11-14", ""],
-    ["거듭나지 아니하면 #3", "admin", "2023-11-14", ""],
+    ["죄사함 #1", "admin", "2023-11-14", "https://www.youtube.com/watch?v=pPSo5Znwem8"],
+    ["죄사함 #2", "admin", "2023-11-14", "https://www.youtube.com/watch?v=2ry7ySSy2q0"],
+    ["죄사함 #3", "admin", "2023-11-14", "https://www.youtube.com/watch?v=lQ2WrqKGVq8"],
+    ["죄사함 #4", "admin", "2023-11-14", "https://www.youtube.com/watch?v=TnCbxG1G2ZQ"],
+    ["죄사함 #5", "admin", "2023-11-14", "https://www.youtube.com/watch?v=eKXkmBfWEJU"],
+    ["거듭나지 아니하면 #1", "admin", "2023-11-14", "https://www.youtube.com/watch?v=vIGg1J-82NQ"],
+    ["거듭나지 아니하면 #2", "admin", "2023-11-14", "https://www.youtube.com/watch?v=CDeTTvatwww"],
+    ["거듭나지 아니하면 #3", "admin", "2023-11-14", "https://www.youtube.com/watch?v=jetl0hg9FtQ"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2023 */
   "MD2023_Job": { title: "목동교회 2023", desc: "", posts: [
-    ["욥의 인내 #1", "ykchoi", "2023-11-08", ""],
-    ["욥의 인내 #2", "ykchoi", "2023-11-08", ""],
-    ["욥의 인내 #3", "ykchoi", "2023-11-08", ""],
-    ["욥의 인내 #4", "ykchoi", "2023-11-08", ""],
-    ["욥의 인내 #5", "ykchoi", "2023-11-08", ""],
-    ["욥의 인내 #6", "ykchoi", "2023-11-08", ""],
+    ["욥의 인내 #1", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=HdYnZha9OVk"],
+    ["욥의 인내 #2", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=Dul2fyx7P_Q"],
+    ["욥의 인내 #3", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=ZxyI5-rk7nA"],
+    ["욥의 인내 #4", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=rzwwWuOlQZw"],
+    ["욥의 인내 #5", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=dIcC32UL5Oc"],
+    ["욥의 인내 #6", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=lOZzvGEvOTA"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2024 봄 */
   "MD2024_1": { title: "목동교회 2024 봄", desc: "", posts: [
-    ["이사야가 전한 복음 #1", "admin", "2024-05-14", ""],
-    ["이사야가 전한 복음 #2", "admin", "2024-05-14", ""],
-    ["이사야가 전한 복음 #3", "admin", "2024-05-14", ""],
-    ["이사야가 전한 복음 #4", "admin", "2024-05-14", ""],
-    ["이사야가 전한 복음 #5", "admin", "2024-05-14", ""],
-    ["이사야가 전한 복음 #6", "admin", "2024-05-14", ""],
-    ["이사야가 전한 복음 (주제와 순서)", "ykchoi", "2024-06-03", ""],
-    ["이사야가 전한 복음 말씀 후", "ykchoi", "2024-07-22", ""],
+    ["이사야가 전한 복음 #1", "admin", "2024-05-14", "https://www.youtube.com/watch?v=OWWjuZ2fWyw"],
+    ["이사야가 전한 복음 #2", "admin", "2024-05-14", "https://www.youtube.com/watch?v=-Q8ZxmxyWWk"],
+    ["이사야가 전한 복음 #3", "admin", "2024-05-14", "https://www.youtube.com/watch?v=FL-xAvFeNHE"],
+    ["이사야가 전한 복음 #4", "admin", "2024-05-14", "https://www.youtube.com/watch?v=zTUPP0P8neQ"],
+    ["이사야가 전한 복음 #5", "admin", "2024-05-14", "https://www.youtube.com/watch?v=N8PyBdaUURo"],
+    ["이사야가 전한 복음 #6", "admin", "2024-05-14", "https://www.youtube.com/watch?v=qLs1G_WZqG8"],
+    ["이사야가 전한 복음 (주제와 순서)", "ykchoi", "2024-06-03", "https://www.youtube.com/watch?v=A8m7dVq7ujs"],
+    ["이사야가 전한 복음 말씀 후", "ykchoi", "2024-07-22", "https://www.youtube.com/watch?v=juAAs9IFFS0"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2024 가을 */
   "MD2024_2": { title: "목동교회 2024 가을", desc: "", posts: [
-    ["천국은 마치 #1", "admin", "2024-10-26", ""],
-    ["천국은 마치 #2", "admin", "2024-10-26", ""],
-    ["천국은 마치 #3", "admin", "2024-10-26", ""],
-    ["천국은 마치 #4", "admin", "2024-10-26", ""],
-    ["천국은 마치 #5", "admin", "2024-10-26", ""],
-    ["천국은 마치 #6", "admin", "2024-10-26", ""],
-    ["천국은 마치 #7", "ykchoi", "2024-11-12", ""],
-    ["천국은 마치 #8", "ykchoi", "2024-12-23", ""],
+    ["천국은 마치 #1", "admin", "2024-10-26", "https://www.youtube.com/watch?v=s5v3jUOBi0Q"],
+    ["천국은 마치 #2", "admin", "2024-10-26", "https://www.youtube.com/watch?v=T6cd2rYAeCs"],
+    ["천국은 마치 #3", "admin", "2024-10-26", "https://www.youtube.com/watch?v=bHIYOKmCLnQ"],
+    ["천국은 마치 #4", "admin", "2024-10-26", "https://www.youtube.com/watch?v=vF85vbfPqy0"],
+    ["천국은 마치 #5", "admin", "2024-10-26", "https://www.youtube.com/watch?v=3u6rRNytJkA"],
+    ["천국은 마치 #6", "admin", "2024-10-26", "https://www.youtube.com/watch?v=mJr-5Pu0iMs"],
+    ["천국은 마치 #7", "ykchoi", "2024-11-12", "https://www.youtube.com/watch?v=1SFpLZs23yA"],
+    ["천국은 마치 #8", "ykchoi", "2024-12-23", "https://www.youtube.com/watch?v=ybkKxJeTQv4"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2025 창세기 질문 */
@@ -1712,13 +1712,13 @@ const BOARDS = {
 
   /* 강해설교 > 아가 */
   "aga": { title: "아가", desc: "", posts: [
-    ["솔로몬의 아가 #1", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #2", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #3", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #4", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #5", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #6", "admin", "2022-01-04", ""],
-    ["솔로몬의 아가 #7", "admin", "2022-01-04", ""],
+    ["솔로몬의 아가 #1", "admin", "2022-01-04", "https://www.youtube.com/watch?v=vqgb4uL4pdw"],
+    ["솔로몬의 아가 #2", "admin", "2022-01-04", "https://www.youtube.com/watch?v=ZU52fY-8xd4"],
+    ["솔로몬의 아가 #3", "admin", "2022-01-04", "https://www.youtube.com/watch?v=onnk3IxpKgw"],
+    ["솔로몬의 아가 #4", "admin", "2022-01-04", "https://www.youtube.com/watch?v=npCdlA_IY7g"],
+    ["솔로몬의 아가 #5", "admin", "2022-01-04", "https://www.youtube.com/watch?v=OwJWEtzfZS4"],
+    ["솔로몬의 아가 #6", "admin", "2022-01-04", "https://www.youtube.com/watch?v=SFl8xXB74CU"],
+    ["솔로몬의 아가 #7", "admin", "2022-01-04", "https://www.youtube.com/watch?v=DrNIZYxvEDQ"],
   ] },
 
   /* 강해설교 > 호세아 */
