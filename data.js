@@ -18,7 +18,7 @@
 const SITE = {
   name: "메시야 성경원",
   nameEn: "The Bible Institute of Messiah",
-  welcome: "메시야 성경원의 biblehana.com에 오신 것을 환영합니다. 설교를 유튜브 채널(@바이블하나)에서도 들으실 수 있습니다.",
+  welcome: "메시야 성경원의 유튜브버전 biblehana.github.io 에 오신 것을 환영합니다. 설교를 유튜브 채널(@바이블하나)에서도 들으실 수 있습니다.",
   copyright: "Copyright 2009-2026 biblehana.com",
   footer: [
     "biblehana.com의 모든 내용의 저작권은 메시야 성경원이 소유합니다.",
