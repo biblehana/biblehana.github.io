@@ -1,5 +1,5 @@
 /* ============================================================
-   메시야 성경원 홈페이지 데이터 파일
+   메시야 성경원 홈페이지 데이터 파일 고린도
    메뉴, 안내문, 글 목록은 모두 이 파일에서 고칩니다.
    (메모장에서 고칠 때는 인코딩을 UTF-8 그대로 저장하세요)
 
@@ -2089,6 +2089,7 @@ const BOARDS = {
     ["고린도전서 #122", "ykchoi", "2026-12-08", "https://www.youtube.com/watch?v=Q8M547NZkQ0"],
     ["고린도전서 #123", "ykchoi", "2026-12-13", "https://www.youtube.com/watch?v=BNL_kja8XOk"],
     ["고린도전서 #124", "ykchoi", "2026-12-20", "https://www.youtube.com/watch?v=7uNnskH7p4s"],
+    ["고린도전서 #125", "ykchoi", "2026-12-27", "https://www.youtube.com/watch?v=irNimeBn35c"],
   ] },
 
   /* 바이블리서치 > 심층토론 > 창세기 1장 */
