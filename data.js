@@ -1,5 +1,5 @@
 /* ============================================================
-   메시야 성경원 홈페이지 데이터 파일 고린도
+   메시야 성경원 홈페이지 데이터 파일
    메뉴, 안내문, 글 목록은 모두 이 파일에서 고칩니다.
    (메모장에서 고칠 때는 인코딩을 UTF-8 그대로 저장하세요)
 
@@ -74,6 +74,10 @@ const MENU = [
       { id: "md2010", name: "목동교회 2010" },
       { id: "md2011", name: "목동교회 2011" },
       { id: "md2012", name: "목동교회 2012" },
+      { id: "MD2014", name: "목동교회 2014" },
+      { id: "MD2015", name: "목동교회 2015" },
+      { id: "MD2016", name: "목동교회 2016" },
+      { id: "MD2017", name: "목동교회 2017" },
       { id: "MD2018", name: "목동교회 2018" },
       { id: "MD2019", name: "목동교회 2019" },
       { id: "MD2023_Job", name: "목동교회 2023" },
@@ -786,8 +790,81 @@ const BOARDS = {
     ["솔로몬의 아가 #7", "admin", "2022-01-04", "https://www.youtube.com/watch?v=DrNIZYxvEDQ"],
   ] },
 
+  /* 사경회 > 목동교회 > 목동교회 2014 */
+  "MD2014": { title: "목동교회 2014", desc: "", posts: [
+    ["gnSSVSJzM80", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #1"],
+    ["uHfWkvjNgIE", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #2"],
+    ["V1q-pFsvBgs", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #3"],
+    ["9mmXFnY8EuQ", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #4"],
+    ["_huxUAq3feg", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #5"],
+    ["lBfBqFuUfwA", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #6"],
+    ["mx3BsZBE214", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #7"],
+    ["kxea5ywXJ8c", "ykchoi", "", "https://www.youtube.com/watch?v=기록된 말씀 #8"],
+    ["s6jMImZPxps", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #1"],
+    ["N0cxTbQSnPc", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #2"],
+    ["Q-zN9Pjgeag", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #3"],
+    ["MGWuI0VrljE", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #4"],
+    ["z0nn5D43rOM", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #5"],
+    ["6flEeZX1_qI", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #6"],
+    ["u15H6DNcZlQ", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #7"],
+    ["yTVlYjZUpLE", "ykchoi", "", "https://www.youtube.com/watch?v=열왕기 #8"],
+    ["52_C9lDvoLY", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #1"],
+    ["mmUCvpW8M40", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #2"],
+    ["zFBkx2wn_E4", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #3"],
+    ["3DHNSZLY5hE", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #4"],
+    ["Ve5sYmo4IFc", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #5"],
+    ["voGZp1J4l5k", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #6"],
+    ["m6biNtSJMeA", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #7"],
+    ["3-r1XNlhLi8", "ykchoi", "", "https://www.youtube.com/watch?v=이사야 #8"],
+  ] },
+
+  /* 사경회 > 목동교회 > 목동교회 2015 */
+  "MD2015": { title: "목동교회 2015", desc: "", posts: [
+    ["wuS083LPewU", "ykchoi", "", "https://www.youtube.com/watch?v=마태복음 #4"],
+    ["mBY3IO8V3-0", "ykchoi", "", "https://www.youtube.com/watch?v=마태복음 #5"],
+    ["xcuNqjqXLr8", "ykchoi", "", "https://www.youtube.com/watch?v=마태복음 #6"],
+    ["HwFVOnqdFs4", "ykchoi", "", "https://www.youtube.com/watch?v=마태복음 #7"],
+    ["WdJCEOmWi9w", "ykchoi", "", "https://www.youtube.com/watch?v=마태복음 #8"],
+    ["8grrUnxyQMA", "ykchoi", "", "https://www.youtube.com/watch?v=마태복음 #9"],
+  ] },
+
+  /* 사경회 > 목동교회 > 목동교회 2016 */
+  "MD2016": { title: "목동교회 2016", desc: "", posts: [
+    ["SJVIdajsFlk", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #1"],
+    ["bQ0TkogkE-E", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #2"],
+    ["riUtRJr3DK4", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #3"],
+    ["QOjyr10spDY", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #4"],
+    ["mSLGn9RXtDI", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #5"],
+    ["HBL-HfK7ZFs", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #6"],
+    ["UEIAq7ATgrk", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #7"],
+    ["q61dLyfOZHE", "ykchoi", "", "https://www.youtube.com/watch?v=유월절 #8"],
+  ] },
+
+  /* 사경회 > 목동교회 > 목동교회 2017 */
+  "MD2017": { title: "목동교회 2017", desc: "", posts: [
+    ["8UE5g_8pls4", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #1"],
+    ["bGwCfBeCbHU", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #2"],
+    ["SEwgf2niJdI", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #3"],
+    ["-i5_VO05PE8", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #4"],
+    ["YqaJuCosGU0", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #5"],
+    ["PCfUESiZB50", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #6"],
+    ["1QDdZ573RqE", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #7"],
+    ["qxD_P4rxzoM", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #8"],
+    ["ST2nHgqN8SI", "ykchoi", "", "https://www.youtube.com/watch?v=북방왕바벨론 #9"],
+  ] },
+
   /* 사경회 > 목동교회 > 목동교회 2018 */
   "MD2018": { title: "목동교회 2018", desc: "", posts: [
+    ["SwyY3hxPekw", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #1"],
+    ["S5pOFz3f-I0", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #2-1"],
+    ["ikTIqgEmIbU", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #2-2"],
+    ["DNd0VoitQIE", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #2-3"],
+    ["Z6xDhSONjhg", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #3"],
+    ["VyaJGzCbRmE", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #4"],
+    ["xNATOAAHUGk", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #5"],
+    ["fV9T3agQVao", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #6-1"],
+    ["GE1Lzf892pk", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #6-2"],
+    ["lsJzZ60eOJY", "ykchoi", "", "https://www.youtube.com/watch?v=부활의증인 #7"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2019 */
@@ -810,6 +887,12 @@ const BOARDS = {
     ["욥의 인내 #4", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=rzwwWuOlQZw"],
     ["욥의 인내 #5", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=dIcC32UL5Oc"],
     ["욥의 인내 #6", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=lOZzvGEvOTA"],
+    ["U7uz2fmbnN4", "ykchoi", "", "https://www.youtube.com/watch?v=잠언 #1"],
+    ["otJWpYoNx7o", "ykchoi", "", "https://www.youtube.com/watch?v=잠언 #2"],
+    ["bTtjtuyVt4E", "ykchoi", "", "https://www.youtube.com/watch?v=잠언 #3"],
+    ["ZPyrhzUeQqw", "ykchoi", "", "https://www.youtube.com/watch?v=잠언 #4"],
+    ["5yjsDJwchsY", "ykchoi", "", "https://www.youtube.com/watch?v=잠언 #5"],
+    ["zS8kyFYNQ38", "ykchoi", "", "https://www.youtube.com/watch?v=잠언 #6"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2024 봄 */
