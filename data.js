@@ -141,7 +141,6 @@ const MENU = [
       { id: "jesus", name: "주 예수 그리스도" },
     ] },
     { id: "bu", name: "성경의 바른 이해" },
-    { id: "gospeltalk", name: "복음의 대화" },
   ] },
   { id: "vdo", name: "비디오", sub: [
     { id: "Vbible1", name: "우리성경얘기합시다 I" },
@@ -872,7 +871,6 @@ const BOARDS = {
     ["부활의증인 #6-1", "ykchoi", "", "https://www.youtube.com/watch?v=fV9T3agQVao"],
     ["부활의증인 #6-2", "ykchoi", "", "https://www.youtube.com/watch?v=GE1Lzf892pk"],
     ["부활의증인 #7", "ykchoi", "", "https://www.youtube.com/watch?v=lsJzZ60eOJY"],
-    ["부활의증인 #8", "ykchoi", "", "https://www.youtube.com/watch?v=hdhAdgJeKL8"],
   ] },
 
   /* 사경회 > 목동교회 > 목동교회 2019 */
@@ -2481,13 +2479,8 @@ const BOARDS = {
     ["중풍병자와 네 사람", "messiah4u", "2010-03-31", "https://www.youtube.com/watch?v=hK3EDxpo8mA"],
     ["부활", "messiah4u", "2010-04-07", "https://www.youtube.com/watch?v=ceDefZ9d-WY"],
     ["여자와 어머니", "messiah4u", "2010-12-26", "https://www.youtube.com/watch?v=Ov0AgSXm8Ew"],
-  ] },
-
-  /* 바이블리서치 > 복음의 대화 */
-  "gospeltalk": { title: "복음의 대화", desc: "", posts: [
-    ["심판에 대하여", "ykchoi", "", "https://www.youtube.com/watch?v=wmlXMo6v-eM"],
-    ["선과 악을 아는 지식", "ykchoi", "", "https://www.youtube.com/watch?v=N9qFrB3aEd8"],
-    ["영혼에 관하여", "ykchoi", "", "https://www.youtube.com/watch?v=FrtgQ-6wEas"],
+    ["심판에대하여", "ykchoi", "2023-11-08", "https://www.youtube.com/watch?v=UXCiJmWDFMo"],
+    ["선과 악을 아는 지식", "admin", "2026-10-12", "https://www.youtube.com/watch?v=OyNdeMyEPHM"],
   ] },
 
   /* 비디오 > 우리성경얘기합시다 I */

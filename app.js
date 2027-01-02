@@ -159,6 +159,17 @@
     ];
   }
 
+  function drawLatest() {
+    const cfg = SITE.latest || {}, b = BOARDS[cfg.board];
+    if (!b) return null;
+    const p = b.posts.filter((x) => x[3]).pop();
+    if (!p) return null;
+    return el("div", { class: "latest" },
+      el("span", { class: "latestLabel" }, cfg.label || "최신 설교"),
+      el("a", { class: "latestLink play", href: p[3], target: "_blank", rel: "noopener" }, p[0]),
+      el("a", { class: "latestMore", href: "#" + cfg.board }, b.title + " 전체 보기 ›"));
+  }
+
   function decode(s) { try { return decodeURIComponent(s); } catch (e) { return s; } }
 
   function route(first) {
@@ -170,7 +181,7 @@
     else if (PATH[id] && BOARDS[id]) { title = BOARDS[id].title; view = drawBoard(id, a); }
     else if (PATH[id] && PAGES[id]) { title = PAGES[id].title; view = drawPage(PAGES[id]); }
     else if (PATH[id]) { title = PATH[id][PATH[id].length - 1].name; view = drawPage({ title, text: ["(준비 중)"] }); }
-    else view = [el("h1", { class: "welcome" }, SITE.welcome)];
+    else view = [el("h1", { class: "welcome" }, SITE.welcome), drawLatest()];
     $("content").replaceChildren(...view.filter(Boolean));
     document.title = title ? `${title} : ${SITE.name}` : SITE.name;
     if (first !== true) { window.scrollTo(0, 0); $("content").focus({ preventScroll: true }); }
